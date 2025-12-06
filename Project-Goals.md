@@ -1,0 +1,1 @@
+The goal of this project is to design, document, and present the MiCasa application concept using professional development practices and GitHub documentation tools.
