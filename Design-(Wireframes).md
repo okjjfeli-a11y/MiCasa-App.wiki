@@ -1,0 +1,1 @@
+Wireframes were created to plan screen layout, navigation, and user flow. These include login screens, dashboards, request forms, bid comparison views, and service history screens. The design focuses on simplicity, clarity, and ease of use.
